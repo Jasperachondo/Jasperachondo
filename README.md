@@ -22,5 +22,5 @@ New Era University
 - Tools: Git, GitHub, Figma, Lucidchart, Eclipse, VSCode
 
 📫 You may reach me at:
-- LinkedIn: [Jasper Lawrenz Achondo](www.linkedin.com/in/jasper-lawrenz-achondo-314105431)
-- Email: [jasperachondo12@gmail.com]([mailto:jasperachondo12@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=jasperachondo12@gmail.com))
+- LinkedIn: [Jasper Lawrenz Achondo](https://www.linkedin.com/in/jasper-lawrenz-achondo-314105431/)
+- Email: [jasperachondo12@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=jasperachondo12@gmail.com)
